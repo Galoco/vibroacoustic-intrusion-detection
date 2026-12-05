@@ -93,3 +93,7 @@ vibroacoustic-intrusion-detection-private/
 The measurement recordings (16 files, about 1.7 GB) are stored offline.
 
 The report and the measurements can only be shared with the authorisation of the industrial partner and of the school. The new code, once finished, can be requested by email: **gcofone@fi.uba.ar**.
+
+## About this repository
+
+Claude (Anthropic's AI assistant) may appear in this repository's contributor list because it was used in 2026 to organize the files and prepare them for GitHub. The project work itself was done by the team listed above.
